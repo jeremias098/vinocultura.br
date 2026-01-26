@@ -1,0 +1,30 @@
+.final {
+  padding: var(--s-7);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-6);
+}
+
+.final__title {
+  margin: 0 0 var(--s-2);
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 2.4vw, 34px);
+}
+
+.final__desc {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 70ch;
+}
+
+.final__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+}
+
+@media (max-width: 920px) {
+  .final { flex-direction: column; align-items: flex-start; }
+}

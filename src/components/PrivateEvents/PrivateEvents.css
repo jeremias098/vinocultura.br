@@ -1,0 +1,14 @@
+.private { padding: var(--s-7); }
+
+.private__list {
+  margin: 0 0 var(--s-6);
+  padding-left: 18px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.private__actions { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+
+@media (max-width: 720px) {
+  .private { padding: var(--s-6); }
+}

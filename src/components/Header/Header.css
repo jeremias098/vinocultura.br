@@ -1,0 +1,146 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    padding: var(--s-4) 0;
+    backdrop-filter: blur(10px);
+    background: rgb(0, 0, 0);
+    border-bottom: 1px solid transparent;
+    transition: border-color 180ms ease, background 180ms ease;
+}
+
+.header--scrolled {
+    border-bottom-color: var(--border);
+    background: rgb(0, 0, 0);
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-5);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+
+}
+
+.brand__logo {
+    width: 15dvw;
+    height: 7dvh;
+
+}
+
+.brand__name {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    letter-spacing: 0.2px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+}
+
+.nav__link {
+    background: transparent;
+    border: 0;
+    color: var(--muted);
+    font-size: 14px;
+    padding: var(--s-2) var(--s-2);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 160ms ease, color 160ms ease;
+}
+
+.nav__link:hover {
+    background: hsl(0, 63%, 58%);
+    color: var(--vc-ink);
+}
+
+.menuBtn {
+    display: none;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 10px 12px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.drawer {
+    position: fixed;
+    inset: 0;
+    z-index: 70;
+}
+
+.drawer__panel {
+    position: absolute;
+    right: 14px;
+    top: 70px;
+    width: min(360px, calc(100% - 28px));
+    padding: var(--s-5);
+}
+
+.drawer__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--s-4);
+}
+
+.drawer__title {
+    font-family: var(--font-serif);
+    font-size: 18px;
+}
+
+.drawer__close {
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text);
+    border-radius: 12px;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.drawer__item {
+    width: 100%;
+    text-align: left;
+    margin: 0 0 var(--s-2);
+    padding: 12px 12px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    cursor: pointer;
+}
+
+.drawer__item:hover {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.drawer__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    border: 0;
+}
+
+@media (max-width: 860px) {
+    .nav {
+        display: none;
+    }
+
+    .menuBtn {
+        display: inline-flex;
+    }
+
+    .brand__logo {
+        width: 25dvw;
+        height: 10dvh;
+
+    }
+}
