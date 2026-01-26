@@ -13,7 +13,7 @@ export default function About() {
         <div 
           className="about__stats card"
           style={{
-            backgroundImage: 'url(/images/about/About.png)',
+            backgroundImage: 'url(images/about/About.png)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             backgroundRepeat: 'no-repeat'

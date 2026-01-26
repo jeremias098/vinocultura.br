@@ -8,8 +8,8 @@ const items = [
     desc:
       "Aulas guiadas para aprender sobre vinhos de forma clara, prática e envolvente — ideal para quem quer começar sem complicação.",
     image: {
-      webp: "/images/ofertas/ofertas_square_1080x1080.webp",
-      jpg: "/images/ofertas/ofertas_square_1080x1080.jpg"
+      webp: "images/ofertas/ofertas_square_1080x1080.webp",
+      jpg: "images/ofertas/ofertas_square_1080x1080.jpg"
     }
   },
   {
@@ -17,8 +17,8 @@ const items = [
     desc:
       "Experiências sensoriais conduzidas, com curadoria especial e histórias por trás de cada vinho.",
     image: {
-      webp: "/images/eventos/eventos_square_1080x1080.webp",
-      jpg: "/images/eventos/eventos_square_1080x1080.jpg"
+      webp: "images/eventos/eventos_square_1080x1080.webp",
+      jpg: "images/eventos/eventos_square_1080x1080.jpg"
     }
   },
   {
@@ -26,8 +26,8 @@ const items = [
     desc:
       "Encontros exclusivos como o Tinto y Tinta, unindo vinho, arte e gastronomia em um formato memorável.",
     image: {
-      webp: "/images/eventos/eventos_desktop_1200x675.webp",
-      jpg: "/images/eventos/eventos_desktop_1200x675.jpg"
+      webp: "images/eventos/eventos_desktop_1200x675.webp",
+      jpg: "images/eventos/eventos_desktop_1200x675.jpg"
     }
   }
 ];

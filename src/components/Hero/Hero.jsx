@@ -9,10 +9,10 @@ export default function Hero() {
     <section id="top" className="hero">
       <div className="hero__bg">
         <picture className="hero__imageWrap" aria-hidden="true">
-          <source media="(max-width: 980px)" srcSet="/images/hero/hero_mobile_1080x1350.webp" type="image/webp" />
-          <source srcSet="/images/hero/hero_desktop_1920x1080.webp" type="image/webp" />
-          <source media="(max-width: 980px)" srcSet="/images/hero/hero_mobile_1080x1350.jpg" type="image/jpeg" />
-          <img className="hero__image" src="/images/hero/hero_desktop_1920x1080.jpg" alt={site.brand} />
+          <source media="(max-width: 980px)" srcSet="images/hero/hero_mobile_1080x1350.webp" type="image/webp" />
+          <source srcSet="images/hero/hero_desktop_1920x1080.webp" type="image/webp" />
+          <source media="(max-width: 980px)" srcSet="images/hero/hero_mobile_1080x1350.jpg" type="image/jpeg" />
+          <img className="hero__image" src="images/hero/hero_desktop_1920x1080.jpg" alt={site.brand} />
         </picture>
         <div className="hero__overlay" aria-hidden="true" />
       </div>
