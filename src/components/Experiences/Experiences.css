@@ -10,6 +10,10 @@
   padding: var(--s-6);
 }
 
+.expCard:hover{
+   transform: scale(1.06);
+}
+
 .expCard__media {
   border-radius: var(--radius-sm);
   overflow: hidden;
@@ -45,6 +49,7 @@
 
 .expCard__cta:hover {
   text-decoration: underline;
+ 
 }
 
 .expCTA {
