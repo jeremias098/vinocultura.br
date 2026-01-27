@@ -19,12 +19,21 @@ export default function Header() {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const go = (id) => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    el.scrollIntoView({ behavior: "smooth", block: "start" });
-    setOpen(false);
-  };
+const go = (id) => {
+  const el = document.getElementById(id);
+  if (!el) return;
+  
+  const headerOffset = 80; // Altura de tu header fijo
+  const elementPosition = el.getBoundingClientRect().top;
+  const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+  window.scrollTo({
+    top: offsetPosition,
+    behavior: "smooth"
+  });
+  
+  setOpen(false);
+};
 
   return (
     <header className={`header ${scrolled ? "header--scrolled" : ""}`}>
