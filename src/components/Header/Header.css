@@ -140,8 +140,9 @@
     }
 
     .brand__logo {
-        width: 25dvw;
-        height: 10dvh;
+        width: 10dvw;
+        height: 5dvh;
+
 
     }
 }
