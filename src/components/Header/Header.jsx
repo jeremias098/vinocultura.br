@@ -42,10 +42,6 @@ const go = (id) => {
           <img
             className="brand__logo"
             src="images/logo/logo_vc.png"
-            srcSet="images/logo/logo_vc.png 128w, images/logo/logo_vc.png 256w, images/logo/logo_vc.png 512w"
-            sizes="32px"
-            width="32"
-            height="32"
             alt={site.brand}
           />
          
